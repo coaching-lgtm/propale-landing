@@ -1,0 +1,13 @@
+export { default as Header } from './Header';
+export { default as Hero } from './Hero';
+export { default as Section } from './Section';
+export { default as ProgramContext } from './ProgramContext';
+export { default as NeedsSection } from './NeedsSection';
+export { default as ApproachSection } from './ApproachSection';
+export { default as ModuleTimeline } from './ModuleTimeline';
+export { default as PricingBlock } from './PricingBlock';
+export { default as MethodsSection } from './MethodsSection';
+export { default as KPICard } from './KPICard';
+export { default as ResourceLinks } from './ResourceLinks';
+export { default as TrackingPlaceholder } from './TrackingPlaceholder';
+export { default as ClientNotes } from './ClientNotes';

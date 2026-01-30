@@ -1,0 +1,387 @@
+{
+  "slug": "inet-process",
+  "clientName": "iNet Process",
+  "contactName": "Philippe GILLOTIN",
+  "contactClient": "Arsène",
+  "meetingDate": "janvier 2026",
+  "colors": {
+    "primary": "#1B2145",
+    "accent": "#FAD728"
+  },
+  "pricing": {
+    "total": "10 000 €",
+    "details": "4 demi-journées + 6 one-one intersessions"
+  },
+  "content": {
+    "welcome": {
+      "title": "Bienvenue dans notre espace de collaboration",
+      "paragraphs": [
+        "J'ai pensé cet endroit pour que tout soit plus simple : partager des docs, poser des questions et suivre l'avancée de notre projet, le tout sans prise de tête.",
+        "Un espace clair, efficace et prêt à vous servir.",
+        "Fais un tour, explore un peu les ressources que j'ai mis à disposition. C'est fait pour toi !",
+        "Et si jamais quelque chose t'échappe, je suis là. Toujours."
+      ]
+    },
+    "programContext": {
+      "title": "Pourquoi ce nouveau format ?",
+      "intro": "Suite à notre échange avec Arsène, ce programme a été entièrement repensé pour tenir dans l'enveloppe budgétaire de 10 000 € TTC tout en garantissant un accompagnement à forte valeur ajoutée, sur-mesure, et impactant pour les équipes commerciales d'iNet Process.",
+      "changes": [
+        {
+          "title": "Optimisation des sessions collectives",
+          "description": "4 demi-journées au lieu de 5, pour optimiser l'allocation du temps et des ressources."
+        },
+        {
+          "title": "Échanges one-to-one intersessions",
+          "description": "Remplacement des visios post-accompagnement par des échanges individuels entre chaque session, permettant un suivi ciblé, pragmatique et ancré dans l'opérationnel."
+        },
+        {
+          "title": "Cadrage clair et figé",
+          "description": "Aucune ambiguïté, pas de module optionnel. Ce programme est structuré et verrouillé dès le départ."
+        },
+        {
+          "title": "Focus 100% terrain",
+          "description": "Focalisation exclusive sur l'activité commerciale. Aucun temps consacré à l'analyse managériale ou aux réunions d'équipe. L'accompagnement se concentre sur les commerciaux terrain."
+        }
+      ]
+    },
+    "needs": {
+      "title": "Rappel des besoins",
+      "intro": "Suite à nos échanges avec Arsène, voici un récapitulatif des problématiques et objectifs exprimés pour l'équipe commerciale d'iNet Process :",
+      "items": [
+        {
+          "title": "Problématique Générale",
+          "details": [
+            "Le pôle commercial, composé de profils nécessitant un accompagnement structuré pour monter en compétences et atteindre des objectifs ambitieux."
+          ]
+        },
+        {
+          "title": "Qualification des Leads",
+          "problem": "Les leads générés ne sont pas toujours de \"vrais\" leads qualifiés, entraînant une perte de temps et d'opportunités.",
+          "expectation": "Assurer que les leads qualifiés soient réellement pertinents et exploitables, maîtriser des méthodologies de qualification avancées."
+        },
+        {
+          "title": "Taux de Closing et Mentalité",
+          "problem": "Un taux de closing jugé insuffisant et un manque de \"mentalité de closer\" au sein de l'équipe.",
+          "expectation": "Développer une approche plus proactive et orientée vers la finalisation des ventes."
+        },
+        {
+          "title": "Posture Commerciale",
+          "problem": "Besoin de renforcer la confiance, l'aisance et la posture des commerciaux face aux prospects.",
+          "expectation": "Travailler sur la voix, le rythme, le ton, l'écoute et le langage corporel."
+        },
+        {
+          "title": "Autonomie de l'Équipe",
+          "problem": "Les managers ne peuvent pas être constamment derrière chaque commercial.",
+          "expectation": "Rendre l'équipe plus autonome dans la gestion de leurs deals et l'application des techniques de vente."
+        }
+      ]
+    },
+    "approach": {
+      "title": "Mon accompagnement en réponse",
+      "intro": "Cet accompagnement est conçu pour être immersif, pratique et orienté résultats. Il comprend 4 sessions en présentiel d'une demi-journée (3h) chacune, complétées par des échanges individuels one-to-one entre chaque session.",
+      "philosophy": "Coaching intensif et suivi rapproché, basé sur l'analyse de cas concrets, des jeux de rôle, des ateliers pratiques et un renforcement des bonnes habitudes. Approche \"human first\" et gamification.",
+      "participants": "Les 6 commerciaux terrain d'iNet Process.",
+      "methodology": [
+        {
+          "icon": "👉",
+          "text": "On part du terrain : jeux, mises en situation, roleplays"
+        },
+        {
+          "icon": "👉",
+          "text": "Puis on débriefe, on modélise, on ancre les bons réflexes"
+        },
+        {
+          "icon": "👉",
+          "text": "One-to-one entre chaque session pour un suivi personnalisé"
+        }
+      ],
+      "themes": [
+        "Posture commerciale",
+        "Phase de découverte (SPIN)",
+        "Écoute active",
+        "Argumentaire & Closing",
+        "Gestion des objections"
+      ]
+    },
+    "modules": {
+      "title": "Détail du programme",
+      "sessions": [
+        {
+          "number": 1,
+          "title": "Diagnostic & Posture commerciale",
+          "emoji": "🧠",
+          "objectives": [
+            "Travailler sur la posture : voix, rythme, confiance, ton, corps, écoute",
+            "Identifier les points forts et axes de progrès individuels",
+            "Définir les objectifs de montée en compétence"
+          ],
+          "content": [
+            {
+              "title": "Jeu interactif de présentation décalée",
+              "description": "« Il m'est arrivé quelque chose d'extraordinaire » - pour libérer la parole et observer les postures"
+            },
+            {
+              "title": "Travail sur la posture",
+              "description": "Voix, rythme, confiance, ton, langage corporel, écoute active"
+            },
+            {
+              "title": "Diagnostic individuel",
+              "description": "Identification des forces et axes de progrès de chaque commercial"
+            },
+            {
+              "title": "Objectifs personnalisés",
+              "description": "Définition des objectifs de montée en compétence pour chacun"
+            }
+          ],
+          "deliverables": [
+            "Diagnostic individuel des forces et axes de progrès"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Phase de découverte & Écoute active",
+          "emoji": "🕵️‍♂️",
+          "objectives": [
+            "Maîtriser les questions ouvertes vs fermées",
+            "Pratiquer la reformulation et l'approfondissement",
+            "Développer l'écoute commerciale et la relance fine"
+          ],
+          "content": [
+            {
+              "title": "Exercices questions ouvertes/fermées",
+              "description": "Pratique intensive sur les types de questions et leur impact"
+            },
+            {
+              "title": "Méthode SPIN",
+              "description": "Situation, Problème, Implication, Need-payoff - application concrète"
+            },
+            {
+              "title": "Jeux de rôle cas clients",
+              "description": "Mises en situation basées sur des cas réels iNet Process"
+            },
+            {
+              "title": "Écoute et relance fine",
+              "description": "Techniques de reformulation et d'approfondissement"
+            }
+          ],
+          "deliverables": [
+            "Grille de questions SPIN personnalisée iNet Process"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Argumentaire & Closing",
+          "emoji": "🎯",
+          "objectives": [
+            "Construire un argumentaire personnalisé",
+            "Maîtriser les techniques de closing éthiques et engageantes",
+            "Gérer le silence, les signaux faibles et le timing"
+          ],
+          "content": [
+            {
+              "title": "Construction de l'argumentaire",
+              "description": "Élaboration d'un argumentaire personnalisé et impactant"
+            },
+            {
+              "title": "Techniques de closing",
+              "description": "Méthodes éthiques et engageantes pour conclure"
+            },
+            {
+              "title": "Gestion du silence et du timing",
+              "description": "Apprendre à utiliser le silence, repérer les signaux faibles"
+            },
+            {
+              "title": "Atelier objections fréquentes",
+              "description": "Travail collectif sur les objections les plus rencontrées"
+            }
+          ],
+          "deliverables": [
+            "Argumentaire personnalisé",
+            "Battle card des objections iNet Process"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Mise en pratique immersive",
+          "emoji": "🎲",
+          "objectives": [
+            "Mettre en situation complète du cycle de vente",
+            "Pratiquer via des jeux de rôle à scénarios progressifs",
+            "Ancrer les apprentissages et célébrer les progrès"
+          ],
+          "content": [
+            {
+              "title": "Simulation complète du cycle de vente",
+              "description": "De la découverte au closing, en conditions réelles"
+            },
+            {
+              "title": "Jeux de rôle à scénarios progressifs",
+              "description": "Difficulté croissante pour challenger les acquis"
+            },
+            {
+              "title": "Feedback collectifs et croisés",
+              "description": "Retours entre pairs pour un apprentissage collaboratif"
+            },
+            {
+              "title": "Célébration et ancrage final",
+              "description": "Reconnaissance des progrès et ancrage des bonnes pratiques"
+            }
+          ],
+          "deliverables": [
+            "Fiches individuelles forces/axes/actions recommandées",
+            "Grille de suivi des progrès"
+          ]
+        }
+      ],
+      "individualSessions": [
+        {
+          "number": 1,
+          "timing": "Entre Session 1 et Session 2",
+          "objectives": "Debrief à chaud et préparation session 2",
+          "content": [
+            "Debrief à chaud de la session 1",
+            "Recommandations ciblées personnalisées",
+            "Préparation de la session 2 (sujets personnalisés)"
+          ]
+        },
+        {
+          "number": 2,
+          "timing": "Entre Session 2 et Session 3",
+          "objectives": "Travail sur les calls réalisés",
+          "content": [
+            "Travail sur les calls/rendez-vous réalisés entre les sessions",
+            "Recommandations personnalisées",
+            "Ajustements des techniques de découverte"
+          ]
+        },
+        {
+          "number": 3,
+          "timing": "Entre Session 3 et Session 4",
+          "objectives": "Travail sur les situations concrètes",
+          "content": [
+            "Travail sur les situations concrètes rencontrées",
+            "Conseils individualisés pour la session finale",
+            "Préparation de la mise en pratique immersive"
+          ]
+        }
+      ],
+      "shadowing": {
+        "frequency": "",
+        "objectives": []
+      },
+      "signature": {
+        "tagline": "Philippe Gillotin Coaching",
+        "principles": [
+          "🎯 Posture avant technique.",
+          "🧠 Less is more.",
+          "🍝 On ne négocie pas le prix d'un spaghetti."
+        ]
+      }
+    },
+    "investment": {
+      "title": "Investissement",
+      "includes": [
+        {
+          "icon": "users",
+          "title": "Sessions collectives",
+          "details": "4 demi-journées (3h chacune) en présentiel"
+        },
+        {
+          "icon": "package",
+          "title": "One-to-One intersessions",
+          "details": "6h d'échanges individuels (1h × 6 commerciaux)"
+        },
+        {
+          "icon": "clock",
+          "title": "Travail hors session",
+          "details": "10h de préparation, analyse, livrables, débriefs"
+        }
+      ],
+      "reference": "Total d'heures effectives : 28h",
+      "calculation": "Taux horaire moyen : 357 € HT/h (≈428 € TTC/h)",
+      "extras": [
+        "Préparation pédagogique de chaque module (adapté à iNet Process)",
+        "Analyse des réécoutes de calls et/ou écrits commerciaux",
+        "Rédaction de livrables individualisés et plans de progression",
+        "Suivi intersessions et disponibilité hors temps de formation",
+        "Débriefs partagés et retours à la direction (sur demande)",
+        "Création de jeux, exercices, cas concrets spécifiques iNet Process"
+      ],
+      "total": "10 000 €",
+      "totalUnit": "TTC",
+      "devisNote": "Programme structuré, actionnable et immédiatement mobilisable dès validation."
+    },
+    "methods": {
+      "title": "Méthodes & Livrables",
+      "methodsList": [
+        "SPIN Selling",
+        "AIDA",
+        "AIE (traitement objections)",
+        "OPA",
+        "Posture « human first »",
+        "Gamification"
+      ],
+      "deliverables": [
+        "Fiches post-sessions",
+        "Livrables individuels (forces / axes / actions recommandées)",
+        "Suivi des progrès sur grille d'analyse personnalisée"
+      ],
+      "kpisTracked": [
+        "Taux de transformation avant/après",
+        "Nombre de rendez-vous pris / qualifiés",
+        "Niveaux d'aisance et de posture observés (avant / après)",
+        "Niveau d'engagement perçu (auto-évaluation / évaluation croisée)"
+      ]
+    },
+    "kpis": {
+      "title": "Résultats clients - moins de 6 mois après mon passage",
+      "results": [
+        {
+          "company": "ZENCHEF",
+          "emoji": "🍽️",
+          "metric": "Nombre de RDV",
+          "value": "+77%",
+          "description": "des RDV pris sur l'ensemble de la période de formation (avril à juin)"
+        },
+        {
+          "company": "TRACKTOR",
+          "emoji": "🏗️",
+          "metric": "Nombre de RDV",
+          "value": "+20%",
+          "description": "sur le nombre de RDV pris, avec un impact qualitatif des RDV amélioré"
+        },
+        {
+          "company": "STAYCATION",
+          "emoji": "🌴",
+          "metric": "Taux de conversion",
+          "value": "+25%",
+          "description": "de taux de conversion sur décideurs, passant de 43% à 68%"
+        },
+        {
+          "company": "BRIGAD",
+          "emoji": "👷",
+          "metric": "Objectif commercial",
+          "value": "138%",
+          "description": "des objectifs atteints après seulement 1 mois à l'échelle individuelle"
+        }
+      ],
+      "futureNote": "Bientôt vos résultats et succès à venir ⏳"
+    },
+    "resources": {
+      "website": {
+        "label": "philippegillotin.com",
+        "url": "http://philippegillotin.com"
+      },
+      "youtube": {
+        "label": "Ma chaîne YouTube",
+        "url": "https://www.youtube.com/@PhilippeGillotinCoaching"
+      },
+      "notionInfo": [
+        "Les supports de chaque session",
+        "Les livrables (grilles, battle cards, modèles)",
+        "Des ressources complémentaires (articles, vidéos)",
+        "Des tableaux de suivi des progrès de l'équipe"
+      ]
+    }
+  }
+}
